@@ -3,7 +3,7 @@ The `onebusaway-gtfs-realtime-api` module provides a pre-built jar of Java class
     <dependency>
       <groupId>org.onebusaway</groupId>
       <artifactId>onebusaway-gtfs-realtime-api</artifactId>
-      <version>1.0.3</version>
+      <version>1.1.0</version>
     </dependency>
 
 Documentation for all the generated classes can be found in the [current JavaDocs](http://developer.onebusaway.org/modules/onebusaway-gtfs-realtime-api/current/apidocs/).
